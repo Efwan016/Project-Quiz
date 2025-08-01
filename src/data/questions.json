@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Apa fungsi dari elemen HTML <p>",
+    "option1": "Menentukan gaya CSS untuk elemen.",
+    "option2": "Membuat dan menginisialisasi objek.",
+    "option3": "Mengelola koneksi database.",
+    "option4": "Menampilkan teks paragraf.",
+    "answer": "Menampilkan teks paragraf."
+  },
+  {
+        "question": "Kata kunci apa yang digunakan untuk membuat judul di HTML?",
+        "option1": "this",
+        "option2": "new",
+        "option3": "create",
+        "option4": "h1",
+        "answer": "h1"
+  },
+  {
+        "question": "Apa yang dimaksud dengan kata kunci 'src' dalam elemen <img> di HTML?",
+        "option1": "Sumber gambar.",
+        "option2": "Objek prototype dari konstruktor.",
+        "option3": "Alamat URL saat ini.",
+        "option4": "Kata kunci yang sudah dipesan tanpa makna khusus.",
+        "answer": "Sumber gambar."
+  },
+  {
+        "question": "Apa tujuan dari atribut 'href' dalam elemen <a> di HTML?",
+        "option1": "Mendefinisikan nama konstruktor.",
+        "option2": "Menyimpan data pribadi untuk objek.",
+        "option3": "Menambahkan metode dan properti ke semua instansi objek.",
+        "option4": "Menentukan URL tujuan tautan.",
+        "answer": "Menentukan URL tujuan tautan."
+  },
+  {
+        "question": "Bagaimana cara menambahkan warna latar belakang pada elemen HTML?",
+        "option1": "Menggunakan notasi 'dot' (contohnya, obj.property).",
+        "option2": "Dengan memanggil fungsi terpisah dengan nama properti.",
+        "option3": "Dengan menggunakan atribut 'style' dan properti 'background-color'.",
+        "option4": "Dengan menggunakan properti 'prototype' dari konstruktor.",
+        "answer": "Dengan menggunakan atribut 'style' dan properti 'background-color'."
+  }
+]
